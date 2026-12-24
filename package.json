@@ -36,7 +36,7 @@
     "graphql": "^16.14.2",
     "isomorphic-dompurify": "^3.18.0",
     "motion": "^12.42.2",
-    "next": "16.2.10",
+    "next": "16.4.5",
     "nprogress": "^0.2.0",
     "postcss": "^8.5.16",
     "react": "19.2.7",
